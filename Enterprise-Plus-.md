@@ -1,1 +1,0 @@
-**Enterprise Plus Course Profile**
