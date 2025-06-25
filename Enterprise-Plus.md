@@ -14,7 +14,7 @@
 ![image](https://github.com/user-attachments/assets/683deeb5-6043-463f-8cad-0c3dbea6284c)
 
 
-### Enterprise Plus+ 1 day Course Profile (Inc. Pre-Reqs) Download
+### Enterprise Plus+ Profile (Inc. Pre-Reqs) Download
 
 [Enterprise Plus+ 1 day Course Profile (Inc. Pre-Reqs).pdf](https://github.com/user-attachments/files/20907028/Enterprise.Plus%2B.1.day.Course.Profile.Inc.Pre-Reqs.pdf)
 
