@@ -3,10 +3,17 @@
 ### Enterprise Plus+ Course Profile
 
 ![image](https://github.com/user-attachments/assets/148c7de1-b875-4f53-928d-0f4e26455f78)
-![image](https://github.com/user-attachments/assets/6344408f-df00-477f-9879-a5e31a2fc010)
-![image](https://github.com/user-attachments/assets/0f250bc1-05ce-4393-ba4a-bf0f184c9ec5)
-![image](https://github.com/user-attachments/assets/1d525bbc-726d-4e6a-98e6-9d0727e089bf)
-![image](https://github.com/user-attachments/assets/49581db2-6216-45c0-83ed-68e3eb964e0a)
-![image](https://github.com/user-attachments/assets/0e0d92b0-8b9c-4d97-a7fb-2c1149168b67)
+![image](https://github.com/user-attachments/assets/aa31ffa0-5256-49eb-ac9f-51997593db07)
+
+
+### Prerequisites for Training
+
+![image](https://github.com/user-attachments/assets/ea67c679-fc52-419f-9a9b-d6fda1ae9821)
+![image](https://github.com/user-attachments/assets/696b03a5-d952-4385-966d-6721e8f5f1e4)
+![image](https://github.com/user-attachments/assets/885085cb-a8d4-4344-b8bc-7210b47ef5d6)
+![image](https://github.com/user-attachments/assets/683deeb5-6043-463f-8cad-0c3dbea6284c)
+
+
+
 
 
