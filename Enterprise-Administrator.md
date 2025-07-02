@@ -1,3 +1,5 @@
+<br>  **Idox highly recommend the use of <u>two screens</u> during the training**  <br><br>
+
 **Enterprise Administration Course Profile**
 
 [33473-Enterprise Administrator - 2 days-Course Profile-.pdf](https://github.com/user-attachments/files/19583778/33473-Enterprise.Administrator.-.2.days-Course.Profile-.pdf) <br><br>
