@@ -1,6 +1,6 @@
 <br>  **Idox highly recommend the use of <u>two screens</u> during the training**  <br><br>
 
-# Enterprise Plus+ Course Profile
+# Enterprise Plus Course Profile
 
 ![image](https://github.com/user-attachments/assets/148c7de1-b875-4f53-928d-0f4e26455f78)
 ![image](https://github.com/user-attachments/assets/aa31ffa0-5256-49eb-ac9f-51997593db07)
