@@ -19,7 +19,8 @@
 
 ### Enterprise Plus PowerPoint Download
 
-[Enterprise Plus 1 Day.pdf](https://github.com/user-attachments/files/21431169/Enterprise.Plus.1.Day.pdf)
+[Enterprise Plus 1 Day.pdf](https://github.com/user-attachments/files/21433651/Enterprise.Plus.1.Day.pdf)
+
 
 
 
