@@ -10,6 +10,8 @@
 ![image](https://github.com/user-attachments/assets/ea67c679-fc52-419f-9a9b-d6fda1ae9821)
 ![image](https://github.com/user-attachments/assets/696b03a5-d952-4385-966d-6721e8f5f1e4)
 ![image](https://github.com/user-attachments/assets/885085cb-a8d4-4344-b8bc-7210b47ef5d6)
+![Pre Reqs 04 Sending a Test Email](https://github.com/user-attachments/assets/f8373195-284a-418d-8e81-17809c6e5b98)
+![Pre Reqs 05 Sending a Test Email](https://github.com/user-attachments/assets/07630e48-abdb-4225-b296-b31b48535f99)
 ![image](https://github.com/user-attachments/assets/683deeb5-6043-463f-8cad-0c3dbea6284c)
 
 
