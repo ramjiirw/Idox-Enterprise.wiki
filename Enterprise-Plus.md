@@ -15,7 +15,7 @@
 
 ### Enterprise Plus Profile (Inc. Pre-Reqs) Download
 
-[Enterprise Plus+ 1 day Course Profile (Inc. Pre-Reqs).pdf](https://github.com/user-attachments/files/20907028/Enterprise.Plus%2B.1.day.Course.Profile.Inc.Pre-Reqs.pdf)
+[Enterprise Plus 1 day Course Profile (Inc. Pre-Reqs).pdf](https://github.com/user-attachments/files/21434878/Enterprise.Plus.1.day.Course.Profile.Inc.Pre-Reqs.pdf)
 
 ### Enterprise Plus PowerPoint Download
 
