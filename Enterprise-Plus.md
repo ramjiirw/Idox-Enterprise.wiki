@@ -2,8 +2,8 @@
 
 # Enterprise Plus Course Profile
 
-![Enterprise Plus Course Profile 2](https://github.com/user-attachments/assets/8742725b-b5da-41c0-bca6-4e5415ad555f)
-![Enterprise Plus Course Profile 1](https://github.com/user-attachments/assets/07398ceb-4a19-4a11-8c78-02838ae73580)
+![Enterprise Plus Course Profile 1](https://github.com/user-attachments/assets/ba361665-7cef-4391-af85-a7e519c3c011)
+![Enterprise Plus Course Profile 2](https://github.com/user-attachments/assets/43ae8dd2-62fa-4ba2-98ab-88374f60acd7)
 
 
 # Prerequisites for Training
