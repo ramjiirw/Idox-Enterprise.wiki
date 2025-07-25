@@ -24,5 +24,6 @@
 
 ### Lower Level Table = Multiple Emails
 
-<img width="1024" height="1536" alt="Lower Level Table = Multiple Emails" src="https://github.com/user-attachments/assets/434b5d67-7d34-4f8f-a177-7dc7d2c1337f" />
+![Lower Level Table = Multiple Emails](https://github.com/user-attachments/assets/4af20ab0-9ef4-470f-9ffb-3f22c6b03221)
+
 
