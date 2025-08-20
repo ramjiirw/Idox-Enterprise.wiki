@@ -1,6 +1,9 @@
-**Idox highly recommend the use of <u>two screens</u> during the training**  <br>
 
-**Please ensure you meet the training prerequisites outlined below prior to the training**  <br><br>
+<br> **Idox highly recommend the use of <u>two screens</u> during the training**  <br>
+
+> **Please ensure you meet the training prerequisites outlined below prior to the training**  
+
+<br><br>
 
 # Enterprise Plus Course Profile  <br>
 
