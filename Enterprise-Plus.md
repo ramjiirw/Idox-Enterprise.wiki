@@ -10,7 +10,7 @@
 
 <br><br>
 
-# Enterprise Plus Course Profile  <br>
+# Enterprise Plus Course Profile  <br><br>
 
 ![Enterprise Plus Course Profile 1](https://github.com/user-attachments/assets/ba361665-7cef-4391-af85-a7e519c3c011)
 ![Enterprise Plus Course Profile 2](https://github.com/user-attachments/assets/43ae8dd2-62fa-4ba2-98ab-88374f60acd7)
