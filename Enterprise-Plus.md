@@ -4,7 +4,7 @@
 
 ***
 
-Please ensure you meet the training prerequisites outlined below prior to the training
+**Please ensure you meet the training prerequisites outlined below prior to the training**
 
 ***
 
